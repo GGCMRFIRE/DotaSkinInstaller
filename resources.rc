@@ -1,0 +1,7 @@
+#include <windows.h>
+
+#define IDR_SF_ARCANA 101
+#define IDR_PUDGE_ARCANA 102
+
+IDR_SF_ARCANA RCDATA "sf_arcana.vpk"
+IDR_PUDGE_ARCANA RCDATA "pudge_arcana.vpk"
