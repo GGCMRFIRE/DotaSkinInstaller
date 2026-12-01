@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DotaSkinChanger/DotaSkinChanger.vcxproj" Id="92ac1c2f-a031-45c2-aef0-7d3be8b94dee" />
+</Solution>
